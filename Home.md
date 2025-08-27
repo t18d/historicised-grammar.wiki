@@ -2,6 +2,12 @@
 
 [Gildersleeve–Lodge (1894)](https://www.google.com/books/edition/Gildersleeve_s_Latin_Grammar/X8U2HP-49OYC)
 
+[Jowett (1859)](https://www.google.com/books/edition/The_Epistles_of_St_Paul_to_the_Thessalon/_Jw8AAAAYAAJ)
+
+[Le Clerc (1697)](https://www.google.com/books/edition/Joannis_Clerici_Ars_critica_in_qua_ad_st/MKWDIiBkNLoC)
+
 [Pomponius (1484)](https://www.google.com/books/edition/Grammaticae_compendium/1WxIcnwNXPgC)
 
 > See further Keith Percival, ‘[Pomponio Leto's Grammatical Writings](http://www.repertoriumpomponianum.it/themata/grammatical_writings.htm)’, Repertorium Pomponianum.
+
+[Teller (1757)](https://www.google.com/books/edition/De_iudicio_super_variis_lectionibus_Codi/8LBMAAAAcAAJ)
