@@ -12,4 +12,6 @@ Madvig ([1835](https://www.google.com/books/edition/De_formarum_quarundam_verbi_
 
 > See further Keith Percival, ‘[Pomponio Leto's Grammatical Writings](http://www.repertoriumpomponianum.it/themata/grammatical_writings.htm)’, Repertorium Pomponianum.
 
+[Scaglione (1970)](https://archive.org/details/arsgrammaticabib0000scag)
+
 [Teller (1757)](https://www.google.com/books/edition/De_iudicio_super_variis_lectionibus_Codi/8LBMAAAAcAAJ)
