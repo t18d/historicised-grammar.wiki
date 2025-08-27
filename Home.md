@@ -6,6 +6,8 @@
 
 [Le Clerc (1697)](https://www.google.com/books/edition/Joannis_Clerici_Ars_critica_in_qua_ad_st/MKWDIiBkNLoC)
 
+Madvig ([1835](https://www.google.com/books/edition/De_formarum_quarundam_verbi_Latini_natur/OZ_FVnypRtoC), [1836](https://www.google.com/books/edition/Jo_Nic_Madvigii_de_formarum_quarundam_ve/-ZFEAAAAcAAJ))
+
 [Pomponius (1484)](https://www.google.com/books/edition/Grammaticae_compendium/1WxIcnwNXPgC)
 
 > See further Keith Percival, ‘[Pomponio Leto's Grammatical Writings](http://www.repertoriumpomponianum.it/themata/grammatical_writings.htm)’, Repertorium Pomponianum.
