@@ -2,6 +2,8 @@
 
 [Gildersleeve–Lodge (1894)](https://www.google.com/books/edition/Gildersleeve_s_Latin_Grammar/X8U2HP-49OYC)
 
+[Housman (1905)](https://www.google.com/books/edition/Q_Horatii_Flacci_Epistola_ad_Pisones_Edi/dPnb4qh8HrkC)
+
 [Jowett (1859)](https://www.google.com/books/edition/The_Epistles_of_St_Paul_to_the_Thessalon/_Jw8AAAAYAAJ)
 
 [Le Clerc (1697)](https://www.google.com/books/edition/Joannis_Clerici_Ars_critica_in_qua_ad_st/MKWDIiBkNLoC)
