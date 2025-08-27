@@ -8,9 +8,13 @@
 
 Madvig ([1835](https://www.google.com/books/edition/De_formarum_quarundam_verbi_Latini_natur/OZ_FVnypRtoC), [1836](https://www.google.com/books/edition/Jo_Nic_Madvigii_de_formarum_quarundam_ve/-ZFEAAAAcAAJ))
 
-[Pomponius (1484)](https://www.google.com/books/edition/Grammaticae_compendium/1WxIcnwNXPgC)
+[Naek (1829)](https://books.google.com/books?id=5FVfAAAAcAAJ&pg=PA324)
+
+[Pomponio (1484)](https://www.google.com/books/edition/Grammaticae_compendium/1WxIcnwNXPgC)
 
 > See further Keith Percival, ‘[Pomponio Leto's Grammatical Writings](http://www.repertoriumpomponianum.it/themata/grammatical_writings.htm)’, Repertorium Pomponianum.
+
+[Pontano (1507)](https://www.google.com/books/edition/Pontani_Actius_de_numeris_poeticis_lege/jpvBy3zMjmEC)
 
 [Scaglione (1970)](https://archive.org/details/arsgrammaticabib0000scag)
 
