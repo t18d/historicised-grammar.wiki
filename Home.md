@@ -10,6 +10,8 @@ Kühner (1834–5): [i](https://www.google.com/books/edition/Ausf%C3%BChrliche_G
 
 Kühner (1877–9): [i](https://www.google.com/books/edition/Ausf%C3%BChrliche_Grammatik_der_lateinischen/2YAA60PJj4kC)
 
+Kühner–Blass: [i (1890)](https://www.google.com/books/edition/Ausf%C3%BChrliche_Grammatik_der_griechischen/cmlHAQAAMAAJ)
+
 [Le Clerc (1697)](https://www.google.com/books/edition/Joannis_Clerici_Ars_critica_in_qua_ad_st/MKWDIiBkNLoC)
 
 Madvig ([1835](https://www.google.com/books/edition/De_formarum_quarundam_verbi_Latini_natur/OZ_FVnypRtoC), [1836](https://www.google.com/books/edition/Jo_Nic_Madvigii_de_formarum_quarundam_ve/-ZFEAAAAcAAJ))
