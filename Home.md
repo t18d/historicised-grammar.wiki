@@ -2,6 +2,8 @@
 
 [Gildersleeve–Lodge (1894)](https://www.google.com/books/edition/Gildersleeve_s_Latin_Grammar/X8U2HP-49OYC)
 
+Holland (1603): [i](https://www.google.com/books/edition/The_Philosophie_Commonlie_Called_the_Mor/KR3GOUnAAscC), [ii](https://www.google.com/books/edition/The_Philosophie_Commonlie_Called_the_Mor/37O7ssi5bIkC)
+
 [Housman (1905)](https://www.google.com/books/edition/Q_Horatii_Flacci_Epistola_ad_Pisones_Edi/dPnb4qh8HrkC)
 
 [Jowett (1859)](https://www.google.com/books/edition/The_Epistles_of_St_Paul_to_the_Thessalon/_Jw8AAAAYAAJ)
