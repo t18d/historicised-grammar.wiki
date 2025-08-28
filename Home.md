@@ -6,9 +6,9 @@
 
 [Jowett (1859)](https://www.google.com/books/edition/The_Epistles_of_St_Paul_to_the_Thessalon/_Jw8AAAAYAAJ)
 
-Kühner (1834–5): [i](https://www.google.com/books/edition/Ausf%C3%BChrliche_Grammatik_der_griechischen/h7lDAAAAIAAJ)
+Kühner<sup>1</sup>: [i (1834)](https://www.google.com/books/edition/Ausf%C3%BChrliche_Grammatik_der_griechischen/h7lDAAAAIAAJ)
 
-Kühner (1877–9): [i](https://www.google.com/books/edition/Ausf%C3%BChrliche_Grammatik_der_lateinischen/2YAA60PJj4kC)
+Kühner: [i (1877)](https://www.google.com/books/edition/Ausf%C3%BChrliche_Grammatik_der_lateinischen/2YAA60PJj4kC)
 
 Kühner–Blass: [i (1890)](https://www.google.com/books/edition/Ausf%C3%BChrliche_Grammatik_der_griechischen/cmlHAQAAMAAJ)
 
@@ -20,7 +20,9 @@ Madvig ([1835](https://www.google.com/books/edition/De_formarum_quarundam_verbi_
 
 [Naek (1829)](https://books.google.com/books?id=5FVfAAAAcAAJ&pg=PA324)
 
-Neue (1866): [i](https://www.google.com/books/edition/Formenlehre_der_Lateinischen_Sprache/PJBEAAAAcAAJ)
+Neue<sup>1</sup>: [i (1866)](https://www.google.com/books/edition/Formenlehre_der_Lateinischen_Sprache/PJBEAAAAcAAJ)
+
+Neue–Wagener: [i (1902)](https://www.google.com/books/edition/Formenlehre_der_lateinischen_Sprache_Bd/YgYDAAAAMAAJ)
 
 [Pomponio (1484)](https://www.google.com/books/edition/Grammaticae_compendium/1WxIcnwNXPgC)
 
