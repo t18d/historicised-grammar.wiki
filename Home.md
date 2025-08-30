@@ -1,3 +1,5 @@
+[Albertus (1573)](https://www.google.com/books/edition/Teutsch_Grammatick_oder_Sprach_Kunst/M-dfbTaavrMC)
+
 [_Atene e Roma_](https://onlinebooks.library.upenn.edu/webbin/serial?id=ateneroma)
 
 [Gildersleeve–Lodge (1894)](https://www.google.com/books/edition/Gildersleeve_s_Latin_Grammar/X8U2HP-49OYC)
