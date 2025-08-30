@@ -22,6 +22,8 @@ Kühner–Blass: [i (1890)](https://www.google.com/books/edition/Ausf%C3%BChrlic
 
 Madvig ([1835](https://www.google.com/books/edition/De_formarum_quarundam_verbi_Latini_natur/OZ_FVnypRtoC), [1836](https://www.google.com/books/edition/Jo_Nic_Madvigii_de_formarum_quarundam_ve/-ZFEAAAAcAAJ))
 
+[Melanchthon (1632)](https://www.google.com/books/edition/Philippi_Melanchthonis_Grammatica_Latina/3zQtGiIjm9oC)
+
 [Naek (1829)](https://books.google.com/books?id=5FVfAAAAcAAJ&pg=PA324)
 
 Neue<sup>1</sup>: [i (1866)](https://www.google.com/books/edition/Formenlehre_der_Lateinischen_Sprache/PJBEAAAAcAAJ)
