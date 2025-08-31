@@ -30,6 +30,8 @@ Neue<sup>1</sup>: [i (1866)](https://www.google.com/books/edition/Formenlehre_de
 
 Neue–Wagener: [i (1902)](https://www.google.com/books/edition/Formenlehre_der_lateinischen_Sprache_Bd/YgYDAAAAMAAJ)
 
+[Paris. lat. 7530](https://archivesetmanuscrits.bnf.fr/ark:/12148/cc94636q)
+
 [Pomponio (1484)](https://www.google.com/books/edition/Grammaticae_compendium/1WxIcnwNXPgC)
 
 > See further Keith Percival, ‘[Pomponio Leto's Grammatical Writings](http://www.repertoriumpomponianum.it/themata/grammatical_writings.htm)’, Repertorium Pomponianum.
@@ -39,3 +41,5 @@ Neue–Wagener: [i (1902)](https://www.google.com/books/edition/Formenlehre_der_
 [Scaglione (1970)](https://archive.org/details/arsgrammaticabib0000scag)
 
 [Teller (1757)](https://www.google.com/books/edition/De_iudicio_super_variis_lectionibus_Codi/8LBMAAAAcAAJ)
+
+[Thurot (1868)](https://www.google.com/books/edition/Notices_et_extraits_de_divers_manuscrits/TZf47cfmHpMC)
