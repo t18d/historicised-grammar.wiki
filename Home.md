@@ -2,6 +2,8 @@
 
 [_Atene e Roma_](https://onlinebooks.library.upenn.edu/webbin/serial?id=ateneroma)
 
+[Buffier (1709)](https://www.google.com/books/edition/Grammaire_fran%C3%A7oise_sur_un_plan_nouveau/yH3O-7a7oqQC)
+
 [Gildersleeve–Lodge (1894)](https://www.google.com/books/edition/Gildersleeve_s_Latin_Grammar/X8U2HP-49OYC)
 
 _Grammatici latini_: [i (1857)](https://www.google.com/books/edition/Grammatici_latini_ex_recensione_Henrici/PYJZZdJB7iwC), [iv (1864)](https://www.google.com/books/edition/Grammatici_Latini/77dGAAAAcAAJ), [v (1868)](https://www.google.com/books/edition/Grammatici_latini_ex_recensione_Henrici/22dfAAAAMAAJ), [vi (1874)](https://www.google.com/books/edition/Grammatici_latini_ex_recensione_Henrici/DWZTMNz5jmAC), [vii (1880)](https://www.google.com/books/edition/Grammatici_latini_ex_recensione_Henrici/lmhfAAAAMAAJ)
