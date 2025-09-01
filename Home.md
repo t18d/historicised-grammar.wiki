@@ -32,6 +32,8 @@ Madvig ([1835](https://www.google.com/books/edition/De_formarum_quarundam_verbi_
 
 [Naek (1829)](https://books.google.com/books?id=5FVfAAAAcAAJ&pg=PA324)
 
+[Nestle (1899)](https://www.google.com/books/edition/Einf%C3%BChrung_in_das_griechische_Neue_Test/VJNfZuRzjDwC)
+
 Neue<sup>1</sup>: [i (1866)](https://www.google.com/books/edition/Formenlehre_der_Lateinischen_Sprache/PJBEAAAAcAAJ)
 
 Neue–Wagener: [i (1902)](https://www.google.com/books/edition/Formenlehre_der_lateinischen_Sprache_Bd/YgYDAAAAMAAJ)
@@ -49,3 +51,5 @@ Neue–Wagener: [i (1902)](https://www.google.com/books/edition/Formenlehre_der_
 [Teller (1757)](https://www.google.com/books/edition/De_iudicio_super_variis_lectionibus_Codi/8LBMAAAAcAAJ)
 
 [Thurot (1868)](https://www.google.com/books/edition/Notices_et_extraits_de_divers_manuscrits/TZf47cfmHpMC)
+
+[Wordsworth–White (1889–98)](https://www.google.com/books/edition/Novum_Testamentum_Domini_nostri_Jesu_Chr/NBQb_SB39kcC)
