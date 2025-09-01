@@ -6,6 +6,8 @@
 
 [Gildersleeve–Lodge (1894)](https://www.google.com/books/edition/Gildersleeve_s_Latin_Grammar/X8U2HP-49OYC)
 
+[Girard (1747)](https://www.google.com/books/edition/Les_vrais_principes_de_la_langue_fran%C3%A7o/6cJxxnXRNzQC)
+
 _Grammatici latini_: [i (1857)](https://www.google.com/books/edition/Grammatici_latini_ex_recensione_Henrici/PYJZZdJB7iwC), [iv (1864)](https://www.google.com/books/edition/Grammatici_Latini/77dGAAAAcAAJ), [v (1868)](https://www.google.com/books/edition/Grammatici_latini_ex_recensione_Henrici/22dfAAAAMAAJ), [vi (1874)](https://www.google.com/books/edition/Grammatici_latini_ex_recensione_Henrici/DWZTMNz5jmAC), [vii (1880)](https://www.google.com/books/edition/Grammatici_latini_ex_recensione_Henrici/lmhfAAAAMAAJ)
 
 Holland (1603): [i](https://www.google.com/books/edition/The_Philosophie_Commonlie_Called_the_Mor/KR3GOUnAAscC), [ii](https://www.google.com/books/edition/The_Philosophie_Commonlie_Called_the_Mor/37O7ssi5bIkC)
